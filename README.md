@@ -39,7 +39,7 @@ Arch user
 - Discord : [Lafeer0427](discord.com/users/Lafeer0427)
 - Github : [L4FeeR](https://github.com/L4FeeR)
 
-- You want docs? look at [Here!](https://docs.github.com/en)
+
 
 <!--
 **L4FeeR/L4FeeR** is a ✨ _special_ 
